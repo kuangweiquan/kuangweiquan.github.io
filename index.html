@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>匡惟权 · Weiquan Kuang</title><style>
+* { box-sizing: border-box }
+body { margin: 0; color: #222222; background: #FFFFFF; font: 15px/1.54 "Microsoft YaHei", sans-serif }
+main, footer { max-width: 1150px; margin: auto; padding-inline: 32px }
+main { display: grid; grid-template-columns: 190px minmax(0,1fr); gap: 42px; padding-block: 34px 12px }
+aside { position: sticky; top: 26px; align-self: start }
+aside img { display: block; width: 145px; border-radius: 50%; aspect-ratio: 1; object-fit: cover; object-position: center 38% }
+h1 { font-size: 28px; margin: 12px 0 0 }
+aside em { font: 18px Georgia, serif; color: #626262 }
+aside p { margin: 10px 0 6px }
+a, summary { color: #222222 }
+section { margin-bottom: 20px }
+h2 { font-size: 22px; line-height: 1.3; padding-bottom: 5px; margin: 0 0 9px; border-bottom: 1px solid #dddddd }
+article + article { margin-top: 13px }
+h3 { font-size: 17px; line-height: 1.4; margin: 0 }
+.project-meta { display: inline-block; margin-left: .35em; font-weight: 400; font-size: 13px; color: #626262 }
+p { margin: 3px 0 }
+summary { cursor: pointer; width: fit-content; font-size: 14px }
+ul { margin: 0; padding-left: 1.4em }
+li + li { margin-top: 3px }
+footer { border-top: 1px solid #cccccc; padding-block: 10px; font-size: 12px; color: #626262 }
+
+h1 { font-family: Georgia, "Songti SC", SimSun, serif; color: #181818 }
+h2 { display: flex; align-items: center; gap: 14px; border: 0; padding: 0 }
+h2::after { content: ""; flex: 1; height: 1px; background: #cccccc }
+blockquote { margin: 11px 0 0; padding: 9px 15px; border-left: 2px solid #999999; color: #222222; font: 17px/1.6 "Songti SC", SimSun, serif }
+.result { margin: 3px 0; color: #222222; line-height: 1.4 }
+.result { font: italic 16px/1.4 Georgia, "Songti SC", SimSun, serif }
+.result span { font-family: "Microsoft YaHei", sans-serif; font-style: normal; white-space: nowrap; font-size: 13px }
+aside a { text-decoration-thickness: 1px; text-underline-offset: 3px }
+li::marker { color: #777777 }
+
+@media (max-width: 710px) {
+ main, footer { padding-inline: 18px }
+ main { display: block; padding-top: 20px }
+ aside { position: static; display: flow-root; margin-bottom: 18px }
+ aside img { float: right; width: 86px; margin-left: 12px }
+ aside h1 { margin: 0 }
+}
+</style><main>
+<aside><img alt="个人照" src="profile.jpg"/><h1>匡惟权</h1><em>Weiquan Kuang</em><p>北京交通大学<br>计算机科学与技术学院<br>人工智能专业<br>大三本科生</p><a href="mailto:19892815026@163.com">个人邮箱✉️ ↗</a></aside>
+<div>
+<section id="interests"><h2>个人简介</h2>
+    <p>欢迎来到我的主页，我是匡惟权，一名有志于探索前沿人工智能、计算机技术的学生。</p>
+    <p>研究兴趣包括：AI Agent、大语言模型、强化学习、具身智能、推理优化、可信 AI 等。</p>
+    <blockquote>“投身于探索智能的本质，不做中庸的事，带着好奇心，用最长期的眼光去回答最大的问题。”</blockquote>
+</section>
+
+<section id="research">
+<h2>科研经历 </h2>
+<article><h3>工业长视频流程提取与校验agent <small class="project-meta">2026.04 — 2026.10 · 项目负责人</small></h3><p class="result"><cite lang="en">Understanding Is Not Enough: Positioning Procedural Video Verification as Specification-Conditioned Evidence Seeking and Stateful Validation</cite> <span>（ICML 在投）</span></p><p>针对工业长视频中操作流程复杂、关键证据分散及传统视频理解模型难以判断操作合规性、观察时间窗口较小等问题，研究基于多模态大模型的长视频理解智能体。<br>通过将标准流程SOP转化为具有状态依赖关系的检查点，Agent调用视觉观察工具，结合跨片段记忆实现操作对象与状态的持续追踪，并在有限观察预算下进行主动证据搜索。从而判断操作是否合规，并提供可追溯的视频证据。</p></article>
+<article><h3>多模态大模型动态记忆评测基准 <small class="project-meta">2025.11 — 2026.04 · 项目负责人</small></h3><p class="result"><cite lang="en">MMemBench: Benchmarking Multimodal Memory Context Management Capability in Dynamic Environments</cite> <span>（ACL 在投）</span></p><p>现有多模态评测主要关注静态问答、难以衡量模型在多轮交互中记忆更新与复杂推理能力的问题。<br>为此构建了面向视觉语言模型的动态记忆评测基准。整合多类视觉问答数据集，设计任务；引入用户模拟器，通过动态追问、信息更新、错误误导和无关干扰等交互方式，模拟真实多轮对话场景。评估模型在复杂交互中的记忆保持、信息筛选与推理能力。</p></article>
+<article><h3>开放游戏环境的GUI agent <small class="project-meta">2026.10 — 至今 · 项目负责人</small></h3><p class="result">与传音（Transsion）手机公司达成项目合作</p><p>针对开放式射击游戏中环境变化快、长程任务复杂及大模型推理延迟难以满足实时操控等问题，研究基于多模态感知与分层异步推理的视觉智能体。<br>构建本地感知模型、快速决策模型与云端大模型协同架构。同时探索历史交互轨迹的经验积累与持续学习机制，提升智能体在开放环境中的自主学习能力。</p></article>
+<article><h3>医学影像报告生成系统 <small class="project-meta">2025.10 — 2026.05 · 项目负责人</small></h3><p class="result">获评国家级大学生创新训练项目，系统已取得计算机软件著作权</p><p>针对传统医学影像诊断报告编写耗时及自动生成报告缺乏疾病特征引导等问题，研究基于深度学习的胸部X光影像报告生成方法。<br>采用ResNet-101编码器提取影像特征，Transformer解码器结合疾病分类提示与相似病例检索生成胸部 X 光报告。开发影像上传与报告查看界面。</p></article>
+</section>
+
+<section id="awards"><h2>竞赛荣誉</h2><ul><li>2026 年 MathorCup 数学建模竞赛华北赛区一等奖</li><li>2026 年中国国际大学生创新大赛北京赛区二等奖</li><li>第十五届“挑战杯”中国大学生创业计划竞赛省部级三等奖</li></ul></section>
+<section><h2>综合素质</h2><ul><li>专业技能：Python、PyTorch、TypeScript、Tailwind CSS，熟悉 GitHub 协作开发。</li><li>个人荣誉：北京交通大学三好学生、优秀学生干部、二等学业奖学金及比亚迪奖学金。</li><li>学生工作：担任班长及学习委员，负责班级事务和师生沟通。</li></ul></section>
+</div>
+</main>
+<footer>© 2026 Weiquan Kuang</footer></html>
